@@ -1,0 +1,21 @@
+# Ignore mypy cache files
+.mypy_cache
+
+# Ignore coverage reports
+.coverage
+
+# Ignore HTML coverage reports
+htmlcov
+
+# Ignore app's environment file
+app/.env
+
+# Ignore all files within app/media
+
+# Ignore Alembic configuration file
+alembic.ini
+
+# Ignore Python bytecode files
+__pycache__/
+*.pyc
+

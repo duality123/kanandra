@@ -1,0 +1,1 @@
+import{J as a,K as o,l as r,n as i}from"./3lh9o3Wf.js";import{w as n}from"./CbLPse67.js";const l=a(async s=>{let e,t;if(n().loading=!0,[e,t]=o(()=>r().initToken()),e=await e,t(),!e)return i("/admin/login")});export{l as default};
