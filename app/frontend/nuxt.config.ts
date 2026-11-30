@@ -29,7 +29,7 @@ export default defineNuxtConfig({
     server: {
 
       allowedHosts: [
-        'clammy-buzz-sustainer.ngrok-free.dev'
+        '192.168.1.66:5756'
       ]
 
     }
